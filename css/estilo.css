@@ -26,7 +26,7 @@ a:hover{
 }
 
 
-/*O tamanha da anterio + 80 de largura*/
+/*O tamanho da anterior + 80 de largura*/
 .col1{
 	width: 60px;
 }
@@ -256,7 +256,7 @@ h2.principal{
 	text-align: center;
 }
 
-/* Tentando entender o pq do titulo não fica sem decoração*/
+/* Tentando entender o pq do título não fica sem decoração*/
 .logo-link{
 	text-decoration: none!important;
 }
